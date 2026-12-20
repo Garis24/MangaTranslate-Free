@@ -127,10 +127,12 @@ h1 { margin-bottom: 22px; font: 800 clamp(44px, 6vw, 75px)/1.06 var(--display); 
 .batch-selector-head span { color: #6d5bbc; font: 9px var(--mono); }
 .batch-selector-row { display: grid; grid-template-columns: 14px 30px 1fr auto; align-items: center; gap: 7px; padding: 5px 2px; border-top: 1px solid #e8e8f0; font-size: 9px; }
 .batch-selector-row > i { display: grid; width: 13px; height: 13px; place-items: center; border-radius: 3px; color: white; background: #7662cf; font-size: 9px; font-style: normal; }
+.batch-selector-row > i.unchecked-box { border: 1px solid #b9bdca; background: transparent; }
 .batch-selector-row small { color: #85899a; font-size: 7px; }
 .batch-thumb { height: 28px; border-radius: 3px; background: linear-gradient(145deg, #929bb7, #e6b38d 55%, #384057); }
 .thumb-two { background: linear-gradient(135deg, #788bab, #de9e8d 50%, #39465f); }
 .thumb-three { background: linear-gradient(145deg, #7384a4, #e8c092 50%, #30394f); }
+.thumb-four { background: linear-gradient(135deg, #d2bf9e, #92a4b9 48%, #64718a); }
 .batch-launch { display: flex; align-items: center; justify-content: space-between; margin-top: 7px; padding: 7px 9px; border-radius: 6px; color: #171322; background: linear-gradient(100deg, #c0a3ff, #eea8dd); font-size: 9px; font-weight: 800; }
 .batch-launch b { font-size: 13px; }
 
