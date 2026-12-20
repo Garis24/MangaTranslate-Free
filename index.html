@@ -36,7 +36,7 @@
         <div class="hero-copy">
           <p class="eyebrow"><span class="live-dot"></span> L’extension Chrome pour vos lectures illustrées</p>
           <h1>Les images<br>parlent <span class="gradient-text">votre langue.</span></h1>
-          <p class="hero-lede">Traduisez les bulles de mangas, comics et images directement dans votre navigateur. Choisissez une page, laissez l’OCR repérer le texte, puis retrouvez la traduction dans l’image.</p>
+          <p class="hero-lede">Traduisez les bulles de mangas, comics et images directement dans votre navigateur. Scannez l’onglet, choisissez une ou plusieurs images, puis retrouvez leur traduction dans la page.</p>
           <div class="hero-actions">
             <a class="button button-primary store-cta" data-store-cta href="#install">Ajouter à Chrome <span aria-hidden="true">↗</span></a>
             <a class="button button-quiet" href="#how">Voir comment ça marche <span aria-hidden="true">↓</span></a>
@@ -76,26 +76,60 @@
 
       <section id="features" class="section features-section">
         <div class="section-heading">
-          <p class="eyebrow">FAIT POUR LIRE, PAS POUR CONFIGURER</p>
-          <h2>De la page à la traduction,<br><span class="muted-heading">sans perdre le fil.</span></h2>
-          <p>Les outils essentiels pour comprendre une image et continuer votre lecture.</p>
+          <p class="eyebrow">DE LA PAGE AU RENDU, EN QUELQUES ÉTAPES</p>
+          <h2>Votre chapitre,<br><span class="muted-heading">traduit sans détour.</span></h2>
+          <p>Choisissez les images à traiter, suivez leur progression et retrouvez le rendu là où vous l’attendez.</p>
         </div>
         <div class="feature-grid">
           <article class="feature-card feature-card-large">
-            <div class="feature-visual image-stack" aria-hidden="true"><div class="stack-page page-back">文</div><div class="stack-page page-front"><span>OH ?</span><i>✦</i></div><div class="stack-chip">+ 6 images</div></div>
-            <div class="feature-card-copy"><span class="feature-number">01 / SÉLECTION</span><h3>Trouvez les images sur la page</h3><p>Scannez les images chargées dans l’onglet, choisissez plusieurs pages ou lancez la traduction d’une image au passage de la souris.</p></div>
+            <div class="feature-visual scan-visual" aria-hidden="true">
+              <div class="scan-window">
+                <div class="scan-window-bar"><span></span><span></span><span></span><b>Chapitre ouvert</b></div>
+                <div class="scan-pages">
+                  <div class="scan-page scan-page-one"><span>冒険</span><i>✓</i></div>
+                  <div class="scan-page scan-page-two"><span>出発</span><i>✓</i></div>
+                  <div class="scan-page scan-page-three"><span>新しい道</span><i>✓</i></div>
+                </div>
+                <div class="scan-count"><span>✓</span> 6 images repérées</div>
+              </div>
+            </div>
+            <div class="feature-card-copy"><span class="feature-number">01 / DÉTECTION</span><h3>Repérez les images du chapitre</h3><p>Depuis la popup, lancez « Sélectionner plusieurs images ». L’extension recherche les images présentes dans l’onglet et ses cadres accessibles.</p></div>
           </article>
           <article class="feature-card">
-            <div class="feature-visual crop-visual" aria-hidden="true"><div class="crop-box"><span>選んで</span><b>+</b></div><span class="crop-corner c1"></span><span class="crop-corner c2"></span><span class="crop-corner c3"></span><span class="crop-corner c4"></span></div>
-            <div class="feature-card-copy"><span class="feature-number">02 / CONTRÔLE</span><h3>Choisissez votre zone</h3><p>Capturez l’onglet entier ou dessinez un cadre autour du passage à traduire.</p></div>
+            <div class="feature-visual batch-visual" aria-hidden="true">
+              <div class="batch-page-backdrop"><span></span><i></i><b></b></div>
+              <div class="batch-selector">
+                <div class="batch-selector-head"><strong>Images de cette page</strong><span>3 cochées</span></div>
+                <div class="batch-selector-row"><i>✓</i><span class="batch-thumb thumb-one"></span><span>Page 01</span><small>1240 × 1800</small></div>
+                <div class="batch-selector-row"><i>✓</i><span class="batch-thumb thumb-two"></span><span>Page 02</span><small>1240 × 1800</small></div>
+                <div class="batch-selector-row"><i>✓</i><span class="batch-thumb thumb-three"></span><span>Page 03</span><small>1240 × 1800</small></div>
+                <div class="batch-launch">Lancer 3 images <b>→</b></div>
+              </div>
+            </div>
+            <div class="feature-card-copy"><span class="feature-number">02 / SÉLECTION</span><h3>Composez votre lot</h3><p>Une liste avec vignettes s’affiche directement sur la page. Cochez les images voulues, actualisez la liste ou lancez la traduction du lot.</p></div>
           </article>
           <article class="feature-card">
-            <div class="feature-visual ocr-visual" aria-hidden="true"><div class="ocr-lines"><i></i><i></i><i></i></div><span class="ocr-scan"></span><span class="ocr-tag">TEXTE REPÉRÉ</span></div>
-            <div class="feature-card-copy"><span class="feature-number">03 / RECONNAISSANCE</span><h3>Un OCR adapté à votre usage</h3><p>PaddleOCR et ses modèles tournent localement. OCR.space est aussi disponible en ligne, avec un repli vers le moteur local si nécessaire.</p></div>
+            <div class="feature-visual workflow-visual" aria-hidden="true">
+              <div class="workflow-source"><span class="workflow-bubble">冒険へ！</span><span class="workflow-scan"></span><small>IMAGE</small></div>
+              <span class="workflow-arrow">→</span>
+              <div class="workflow-text">
+                <small>TEXTE RECONNU</small><span class="source-copy">冒険へ！</span>
+                <small>TRADUCTION</small><span class="translated-copy">À l’aventure !</span>
+              </div>
+              <div class="workflow-engine"><span></span> OCR + moteur de traduction choisi</div>
+            </div>
+            <div class="feature-card-copy"><span class="feature-number">03 / OCR &amp; TRADUCTION</span><h3>Du texte reconnu au français</h3><p>Selon vos réglages, PaddleOCR local ou OCR.space lit l’image. Le moteur choisi traduit ensuite les blocs détectés, image par image.</p></div>
           </article>
           <article class="feature-card feature-card-large">
-            <div class="feature-visual render-visual" aria-hidden="true"><div class="render-bubble">You can<br>do it!</div><span class="render-spark">✳</span><div class="render-stamp">PNG <b>↓</b></div></div>
-            <div class="feature-card-copy"><span class="feature-number">04 / RENDU</span><h3>Lisez, puis gardez le résultat</h3><p>Le texte traduit est rendu dans les zones reconnues. Téléchargez l’image finale pour la retrouver plus tard.</p></div>
+            <div class="feature-visual result-visual" aria-hidden="true">
+              <div class="result-page">
+                <div class="result-scene"></div>
+                <div class="result-speech">À l’aventure !</div>
+                <span class="result-caption">IMAGE TRADUITE</span>
+              </div>
+              <div class="result-toolbar"><span class="result-state"><i></i> Terminé</span><span>Original</span><b>↓ Télécharger</b></div>
+            </div>
+            <div class="feature-card-copy"><span class="feature-number">04 / RENDU</span><h3>Retrouvez le résultat sur l’image</h3><p>Les images du lot sont remplacées dans l’onglet. Survolez-en une pour basculer entre l’original et le rendu, ou télécharger le PNG. Les captures et zones ouvrent une page résultat dédiée.</p></div>
           </article>
         </div>
       </section>
@@ -108,9 +142,9 @@
             <p>Pas besoin d’exporter vos pages dans un autre outil pour commencer.</p>
           </div>
           <ol class="steps">
-            <li><span class="step-index">01</span><div><h3>Ouvrez l’extension</h3><p>Depuis la barre d’outils Chrome, lancez le scan des images, une capture ou la sélection d’une zone.</p></div><span class="step-symbol">⌘</span></li>
-            <li><span class="step-index">02</span><div><h3>Choisissez les pages</h3><p>Sélectionnez une ou plusieurs images. Les tâches continuent même si vous fermez le popup.</p></div><span class="step-symbol">▧</span></li>
-            <li><span class="step-index">03</span><div><h3>Lisez et téléchargez</h3><p>L’extension reconnaît le texte, le traduit puis prépare une image avec le texte remplacé.</p></div><span class="step-symbol">↓</span></li>
+            <li><span class="step-index">01</span><div><h3>Lancez le scan</h3><p>Dans la popup, choisissez « Sélectionner plusieurs images » pour repérer les images de l’onglet.</p></div><span class="step-symbol">⌕</span></li>
+            <li><span class="step-index">02</span><div><h3>Cochez les images à traduire</h3><p>La liste de vignettes apparaît sur la page. Ajustez la sélection puis lancez le lot.</p></div><span class="step-symbol">▧</span></li>
+            <li><span class="step-index">03</span><div><h3>Suivez le traitement et lisez</h3><p>OCR et traduction avancent en arrière-plan. Les images du lot se mettent à jour dans l’onglet; une capture ou une zone affiche son résultat dans une page dédiée.</p></div><span class="step-symbol">↓</span></li>
           </ol>
         </div>
       </section>
