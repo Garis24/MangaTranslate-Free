@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111522">
+    <meta name="description" content="Données utilisées par le site MangaTranslate Free et son extension Chrome : traitement local, services tiers et stockage.">
+    <title>Confidentialité · MangaTranslate Free</title>
+    <link rel="icon" type="image/png" href="./assets/icon128.png">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="MangaTranslate Free, accueil">
+        <img src="./assets/icon128.png" alt="" width="38" height="38">
+        <span>Manga<span class="brand-accent">Translate Free</span></span>
+      </a>
+      <a class="nav-cta" href="./index.html">Retour au site</a>
+    </header>
+
+    <main id="main" class="privacy-document">
+      <p class="eyebrow">INFORMATIONS SUR LES DONNÉES</p>
+      <h1>Politique de confidentialité</h1>
+      <p class="privacy-updated">Mise à jour : 20 décembre 2026</p>
+      <p>Cette page décrit les données traitées par le site vitrine MangaTranslate Free et par l’extension Chrome. Les transmissions à des services tiers dépendent des moteurs et options que vous choisissez.</p>
+
+      <section>
+        <h2>Site vitrine</h2>
+        <p>Le site ne propose ni compte, ni formulaire de collecte, ni publicité ou mesure d’audience. Il ne dépose pas de cookie de suivi. Les polices DM Sans, Manrope et DM Mono sont chargées depuis Google Fonts : lors de cette requête, votre navigateur contacte Google et lui transmet les informations techniques habituelles d’une requête web.</p>
+        <p>Si vous ouvrez le paiement ou le portail client, vous êtes redirigé vers Stripe. Stripe traite alors les informations nécessaires au paiement et à la gestion de l’abonnement selon ses propres conditions. Le site et l’extension ne reçoivent pas vos coordonnées de carte bancaire.</p>
+      </section>
+
+      <section>
+        <h2>Traitement des images et des textes</h2>
+        <ul>
+          <li><strong>PaddleOCR local :</strong> l’image est analysée sur votre appareil et n’est pas envoyée à un service OCR par ce moteur.</li>
+          <li><strong>OCR.space :</strong> si vous choisissez ce moteur, l’image est envoyée à OCR.space pour reconnaissance, y compris en mode découverte. En Gratuit, la requête utilise la clé de découverte partagée; en Plus, une clé personnelle configurée est transmise à OCR.space.</li>
+          <li><strong>Traduction :</strong> le texte reconnu est envoyé au moteur choisi, par exemple Google GTX, DeepL ou MyMemory. Si vous configurez Google Cloud Translation, le texte et la clé API correspondante sont transmis à Google.</li>
+          <li><strong>MyMemory avec e-mail :</strong> l’adresse saisie est transmise à MyMemory avec le texte à traduire. En mode anonyme, l’extension ne transmet pas cette adresse.</li>
+        </ul>
+        <p>Les fournisseurs traitent les requêtes selon leurs propres politiques, limites et durées de conservation. L’éditeur de l’extension ne reçoit pas les images ni les textes envoyés directement à ces services.</p>
+      </section>
+
+      <section>
+        <h2>Stockage local dans Chrome</h2>
+        <p>L’extension enregistre dans <code>chrome.storage.local</code>, sur votre appareil, les préférences, les clés API que vous saisissez, l’adresse MyMemory si renseignée, ainsi que la clé de licence et son état de vérification. Les préférences et clés API ne sont pas synchronisées vers un serveur de l’éditeur; la clé de licence est envoyée au service n8n uniquement pour les vérifications décrites ci-dessous.</p>
+        <p>Les clés API sont envoyées uniquement au fournisseur correspondant lorsque vous utilisez le service concerné. Vous pouvez modifier vos paramètres dans l’extension. Le bouton « Désactiver sur cet appareil » supprime la clé de licence et son cache local; les clés API peuvent être effacées dans les paramètres.</p>
+      </section>
+
+      <section>
+        <h2>Vérification de licence</h2>
+        <p>Lorsque vous activez une licence, puis lors des vérifications périodiques, l’extension envoie la clé de licence au webhook de vérification n8n afin de confirmer l’état de l’abonnement. Ce service reçoit la clé et renvoie son état ainsi que sa date d’expiration; il ne reçoit pas vos images, textes OCR ou clés API. La conservation éventuelle des requêtes dépend de la configuration du serveur et de ses journaux.</p>
+      </section>
+
+      <section class="privacy-callout">
+        <h2>Vos choix</h2>
+        <p>Vous choisissez les moteurs utilisés. Le mode PaddleOCR permet de reconnaître les images sans les envoyer à OCR.space; la traduction reste toutefois transmise au moteur de traduction sélectionné. Pour limiter ou supprimer les données détenues par un fournisseur, consultez directement ses paramètres et sa politique de confidentialité.</p>
+        <p>Pour les conditions de l’offre et les fonctionnalités, consultez <a href="./index.html#pricing">la page des offres</a> et <a href="./index.html#faq">la FAQ</a>.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="./index.html">
+        <img src="./assets/icon128.png" alt="" width="30" height="30">
+        <span>Manga<span class="brand-accent">Translate Free</span></span>
+      </a>
+      <p>Des images, des histoires, et une lecture plus libre.</p>
+      <div class="footer-links">
+        <a href="./index.html#features">Fonctionnalités</a>
+        <a href="./index.html#pricing">Offres</a>
+        <a href="./index.html#faq">FAQ</a>
+      </div>
+      <small>Chrome est une marque de Google LLC. Cette extension n’est ni affiliée à Google ni approuvée par les fournisseurs tiers mentionnés.</small>
+    </footer>
+  </body>
+</html>

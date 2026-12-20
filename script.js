@@ -1,4 +1,4 @@
-import { CHROME_WEB_STORE_URL, PLUS_CHECKOUT_URL } from "./site-config.js";
+import { CHROME_WEB_STORE_URL, PLUS_CHECKOUT_URL, PLUS_PORTAL_URL } from "./site-config.js";
 
 document.querySelector("#year").textContent = String(new Date().getFullYear());
 
@@ -23,12 +23,11 @@ for (const link of document.querySelectorAll("[data-store-cta]")) {
     link.rel = "noopener noreferrer";
     continue;
   }
-  link.href = "#install";
+  link.removeAttribute("href");
   link.setAttribute("aria-disabled", "true");
-  link.addEventListener("click", (event) => {
-    event.preventDefault();
-    document.querySelector("#install").scrollIntoView({ behavior: "smooth" });
-  });
+  link.setAttribute("tabindex", "-1");
+  link.classList.add("is-unavailable");
+  link.replaceChildren(document.createTextNode("Bientôt disponible"));
 }
 
 for (const note of document.querySelectorAll("[data-store-note]")) {
@@ -45,6 +44,14 @@ for (const link of document.querySelectorAll("[data-plus-cta]")) {
   } else {
     link.href = "#faq";
     link.setAttribute("aria-label", "Découvrir l’offre Plus et son statut de disponibilité");
+  }
+}
+
+for (const link of document.querySelectorAll("[data-portal-link]")) {
+  if (PLUS_PORTAL_URL) {
+    link.href = PLUS_PORTAL_URL;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
   }
 }
 
